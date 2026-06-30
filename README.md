@@ -88,7 +88,7 @@ sample_config.json      # example runtime config
 tests/test_pipeline.py    # pytest suite
 ```
 
-## Known limitations (deliberately descoped, see design doc section 6)
+## Known limitations 
 
 - Single-hop identity matching only (no multi-hop graph clustering).
 - Resume parsing is regex/heuristic, not ML-based — trades some recall for
