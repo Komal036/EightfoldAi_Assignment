@@ -1,0 +1,15 @@
+Komal Kumari
+kumarikomal3434@gmail.com | Patna, India
+
+Summary
+Final-year Computer Science undergraduate with 1.5+ years experience in applied ML
+and document intelligence systems. Currently at IIT Patna as a Machine Learning Intern.
+
+Skills
+Python, Machine Learning, TensorFlow, FastAPI, Document Intelligence, SQL
+
+Education
+B.Tech in Computer Science, NIT Uttarakhand
+
+Experience
+ML Intern at IIT Patna, working on document understanding pipelines.

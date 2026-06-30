@@ -1,0 +1,5 @@
+email: kumarikomal3434@gmail.com
+Komal Kumari, final-year CS undergrad. Currently at IIT Patna as an ML intern, about 1.5 years of overall hands-on experience across internships and projects. Strong with python, machine learning, tensorflow, and document intelligence pipelines. Title: ML Research Intern. Comes across as sharp and detail-oriented in screening calls.
+
+email: ananya.singh@example.com
+Ananya Singh has roughly 3 years experience and works at Infosys as a backend developer. Comfortable with java, sql, and aws. Title: Backend Developer.

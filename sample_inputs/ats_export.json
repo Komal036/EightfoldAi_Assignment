@@ -1,0 +1,27 @@
+{
+  "candidates": [
+    {
+      "candidate_name": "Komal Kumari",
+      "contact_email": "kumarikomal3434@gmail.com",
+      "contact_phone": "9876543210",
+      "employer": "IIT Patna (ML Intern)",
+      "job_title": "Machine Learning Intern",
+      "skill_tags": "Python3, TensorFlow, Document Intelligence",
+      "internal_req_id": "REQ-88213"
+    },
+    {
+      "candidate_name": "Rahul Verma",
+      "contact_email": "team@sharedcorp.com",
+      "contact_phone": "9123456780",
+      "employer": "SharedCorp",
+      "job_title": "Office Coordinator",
+      "skill_tags": "Excel, Scheduling",
+      "internal_req_id": "REQ-88214"
+    },
+    {
+      "candidate_name": "",
+      "contact_email": null,
+      "contact_phone": "garbage-not-a-record"
+    }
+  ]
+}
